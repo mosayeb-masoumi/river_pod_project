@@ -1,9 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:riverpod_example/riverpod_nooooooooo_code_generation/share_pref_secure_storage/data/repositories/encryption_impl.dart';
-import 'package:riverpod_example/riverpod_nooooooooo_code_generation/share_pref_secure_storage/data/repositories/encryption_key_store_impl.dart';
 import 'package:riverpod_example/riverpod_nooooooooo_code_generation/share_pref_secure_storage/domain/repositories/i_encryption.dart';
-import 'package:riverpod_example/riverpod_nooooooooo_code_generation/share_pref_secure_storage/domain/repositories/i_encryption_key_store.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../data/repositories/shared_preference_impl.dart';
@@ -24,17 +22,12 @@ final encryptionProvider = Provider<IEncryption>((ref) {
   return EncryptionProviderImpl();
 });
 
-final encryptionKeyStoreProvider = Provider<IEncryptionKeyStore>((ref) {
-  return EncryptionKeyStoreImpl(ref.watch(secureStorageProvider));
-});
-
 
 final storageProvider = Provider<IStorage>((ref) {
   return SharedPreferenceImpl(
     ref.watch(sharedPreferencesProvider),
     ref.watch(secureStorageProvider),
-    ref.watch(encryptionProvider),
-    ref.watch(encryptionKeyStoreProvider),
+    // ref.watch(encryptionProvider),
   );
 });
 

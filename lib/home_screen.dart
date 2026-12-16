@@ -28,194 +28,196 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: Colors.red,
-      body: Center(
-        child: Expanded(
-            child: SingleChildScrollView(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            spacing: 5.0,
-            children: [
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const PostCleanScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Clean Arc error handling Tclass Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const TimerScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("timer example")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const ChangeThemeScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Change Theme Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const ChangeLanguageScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Change Language Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const PostPureScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("get post list no code generation Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    final Map<String, dynamic> args = {
-                      'name': 'علی رضایی',
-                      'email': 'ali@example.com',
-                      'age': 28,
-                    };
-                    Navigator.of(context)
-                        .pushNamed(Routes.argumentScreen, arguments: args);
-                  },
-                  child: Text("Argument Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const PaginatedPostsScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Paginated Posts Screen no code generation")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const SearchScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Search Screen no code generation")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const TabbarScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Tabbar Screen no code generation")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const SearchCopyScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Search Copy Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const SearchCopyNewScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Search Copy new Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => const BookStoreScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Book Store Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => ListenScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Listen snake bar navigation Screen")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => DerivedScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Derived Screen ")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => SelectScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("select Screen (show some part of provider)")),
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => HiveProfileScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("Hive Profile Screen")),
-
-              ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => TextStorageScreen(),
-                      ),
-                    );
-                  },
-                  child: Text("SharePref secureStorage Screen")),
-
-
-
-            ],
-          ),
-        )),
+    return SafeArea(
+      child: Scaffold(
+        backgroundColor: Colors.red,
+        body: Center(
+          child: Expanded(
+              child: SingleChildScrollView(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              spacing: 5.0,
+              children: [
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const PostCleanScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Clean Arc error handling Tclass Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const TimerScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("timer example")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const ChangeThemeScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Change Theme Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const ChangeLanguageScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Change Language Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const PostPureScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("get post list no code generation Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      final Map<String, dynamic> args = {
+                        'name': 'علی رضایی',
+                        'email': 'ali@example.com',
+                        'age': 28,
+                      };
+                      Navigator.of(context)
+                          .pushNamed(Routes.argumentScreen, arguments: args);
+                    },
+                    child: Text("Argument Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const PaginatedPostsScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Paginated Posts Screen no code generation")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const SearchScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Search Screen no code generation")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const TabbarScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Tabbar Screen no code generation")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const SearchCopyScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Search Copy Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const SearchCopyNewScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Search Copy new Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const BookStoreScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Book Store Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => ListenScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Listen snake bar navigation Screen")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => DerivedScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Derived Screen ")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => SelectScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("select Screen (show some part of provider)")),
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => HiveProfileScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("Hive Profile Screen")),
+      
+                ElevatedButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => TextStorageScreen(),
+                        ),
+                      );
+                    },
+                    child: Text("SharePref secureStorage Screen")),
+      
+      
+      
+              ],
+            ),
+          )),
+        ),
       ),
     );
   }
